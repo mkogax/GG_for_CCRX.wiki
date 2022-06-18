@@ -1,6 +1,9 @@
 # GG for CCRX
 
-![TeraTerm_GG_demo](https://user-images.githubusercontent.com/11693904/174429751-4b02c4e1-3538-42ac-82f4-0acda6ed0c73.mp4)
+![xxx](https://user-images.githubusercontent.com/11693904/174429751-4b02c4e1-3538-42ac-82f4-0acda6ed0c73.mp4)
+[https://user-images.githubusercontent.com/11693904/174429751-4b02c4e1-3538-42ac-82f4-0acda6ed0c73.mp4](yyy)
+
+[yyy](https://user-images.githubusercontent.com/11693904/174429751-4b02c4e1-3538-42ac-82f4-0acda6ed0c73.mp4)
 
 ![TeraTerm_GG_demo](https://user-images.githubusercontent.com/11693904/174427903-5e018275-cf43-4646-b58b-42d67f5f2497.mp4)  
 
